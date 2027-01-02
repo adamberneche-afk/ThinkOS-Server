@@ -1998,5 +1998,13 @@
     "outcome": "no_findings",
     "issueUrl": null,
     "summary": null
+  },
+  {
+    "timestamp": "2027-01-02T12:28:41.521Z",
+    "mode": "debug",
+    "commitSha": "c8aac8ced7beb8f3ff508290fe723d36a94e44cd",
+    "outcome": "no_findings",
+    "issueUrl": null,
+    "summary": null
   }
 ]
